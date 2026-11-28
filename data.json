@@ -1,10 +1,10 @@
 {
     "status": "Success",
-    "last_run": "2026-11-28T04:50:56Z",
+    "last_run": "2026-11-28T13:51:47Z",
     "cloudflare": {
-        "http_percent": "44.834711",
-        "other_percent": "55.165289",
-        "last_updated": "2026-11-28T03:15:00Z"
+        "http_percent": "44.437616",
+        "other_percent": "55.562384",
+        "last_updated": "2026-11-28T12:15:00Z"
     },
     "ioda": {
         "bgp": {
