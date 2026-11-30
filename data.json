@@ -1,16 +1,20 @@
 {
     "status": "Success",
-    "last_run": "2026-11-29T19:28:04Z",
+    "last_run": "2026-11-30T01:31:41Z",
     "cloudflare": {
-        "http_percent": "43.296147",
-        "other_percent": "56.703853",
-        "last_updated": "2026-11-29T18:00:00Z"
+        "http_percent": "43.004177",
+        "other_percent": "56.995823",
+        "last_updated": "2026-11-30T00:00:00Z"
     },
     "ioda": {
         "bgp": {
-            "current": "N/A",
-            "status": "Unknown",
-            "chart_data": []
+            "current": 41784,
+            "average": 41784,
+            "drop_percent": 0.0,
+            "status": "Normal",
+            "chart_data": [
+                41784
+            ]
         },
         "ping": {
             "current": "N/A",
